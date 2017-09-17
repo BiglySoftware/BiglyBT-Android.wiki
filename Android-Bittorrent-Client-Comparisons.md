@@ -50,9 +50,9 @@ Top 3 Android Apps for "Torrent" search on Google Play as of 9/12/2017, compared
 | Power Supply Only Download | :white_check_mark: Yes | :x: No | :white_check_mark: Yes | :x: Pro version? |
 | Battery Level Limitation | :x: No | :x: Pro | :white_check_mark: Yes | :x: No | 
 | <br> **Network**<br> :cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom: | <br>**BiglyBT**<br> :cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom: | <br> **µTorrent**<br>:cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom: | <br> **Flud**<br> :cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom: | <br> **Vuze**<br>  :cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom: |
-| Wifi Black/WhiteList | :x: No | :x: No | :x: No | :x: No |
-| IP Filter | :x: No | :x: No | :white_check_mark: Yes | :x: No | 
-| Proxy | :x: No | :x: Pro | :white_check_mark: Yes | :x: No | 
+| [Wifi Black/WhiteList](https://vote.biglybt.com/android#Issue4) | :x: No | :x: No | :x: No | :x: No |
+| [IP Filter](https://vote.biglybt.com/android#Issue5) | :x: No | :x: No | :white_check_mark: Yes | :x: No | 
+| [Proxy](https://vote.biglybt.com/android#Issue6) | :x: No | :x: Pro | :white_check_mark: Yes | :x: No | 
 | Configurable Incoming Port | :x: No | :white_check_mark: Yes | :white_check_mark: Yes<BR>:white_check_mark: Allows Random | :white_check_mark: Yes |
 | <br> **Tracker**<br> :cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom: | <br>**BiglyBT**<br> :cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom: | <br> **µTorrent**<br>:cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom: | <br> **Flud**<br> :cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom: | <br> **Vuze**<br>  :cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom: |
 | [View Trackers](https://vote.biglybt.com/android#Issue3) | :x: No | :x: No | :white_check_mark: Yes | :white_check_mark: Yes | 
