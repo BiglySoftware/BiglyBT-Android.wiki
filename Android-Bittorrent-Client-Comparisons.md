@@ -55,7 +55,7 @@ Top 3 Android Apps for "Torrent" search on Google Play as of 9/12/2017, compared
 | Proxy | :x: No | :x: Pro | :white_check_mark: Yes | :x: No | 
 | Configurable Incoming Port | :x: No | :white_check_mark: Yes | :white_check_mark: Yes<BR>:white_check_mark: Allows Random | :white_check_mark: Yes |
 | <br> **Tracker**<br> :cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom: | <br>**BiglyBT**<br> :cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom: | <br> **µTorrent**<br>:cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom: | <br> **Flud**<br> :cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom: | <br> **Vuze**<br>  :cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom: |
-| View Trackers | :x: No | :x: No | :white_check_mark: Yes | :white_check_mark: Yes | 
+| [View Trackers](https://vote.biglybt.com/android#Issue3) | :x: No | :x: No | :white_check_mark: Yes | :white_check_mark: Yes | 
 | Edit Trackers | :x: No | :x: No | :white_check_mark: Yes | :x: No | 
 | Force Announce | :white_check_mark: Yes | :x: No | :white_check_mark: Yes | :x: No | 
 
